@@ -135,6 +135,6 @@
 - 浓度太高可以10g为单位bypass
 - 冰手冲两段浸泡 20g
   - Zerno Z1: 525
-  - 20g: 60g 92C 60s + 140g (92C 40s | 70C 60s)
+  - 20g: 60g 92C 60s + 140g (92C 40s / 70C 60s)
     - 从注水开始算
-- 磨豆机径粒半径: Z1 575 > K-Ultra 7.5 = Lido OG 1200 > Z1 550
+- 磨豆机径粒半径: `Zerno Z1 SSP Cast V2 585` = `Lido OG 1300` > `Z1 575` > `K-Ultra 7.5` = `Lido OG 1200` > `Z1 550`
