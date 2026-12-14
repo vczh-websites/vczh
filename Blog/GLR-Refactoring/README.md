@@ -1339,13 +1339,10 @@ vscode在前一段时间允许大家用github copilot来登录openai的codex cod
 
 可惜这一套在对付VlppParser2的时候依然失败了，可见对于这种整个项目就是一个函数的C++代码，跑一次单元测试能出来1G log的C++工程，目前LLM还是显得无能为力。于是最终花了一个多月的时间，手动把这个超大重构给完成了。有感而发，写下了这篇博客。
 
-<!--
-copilot翻译成英语
-- 改正错别字，改正语法错误，最低限度地调整语序
-- 原文复制到en_us.md
-- 抽出所有标题和段落，生成task list，写进en_us_todo.md
-- 一边翻译一边标记todo一边生成词汇表vocabulary.md
-- 翻译的结果保存金en_us_translation.md，标题重写，翻译的时候一段中文注释一段英语
-- 结束后重新复制回en_us.md
-- git对比一下翻译是否完整
--->
+## 尾声2
+
+> 此刻正是2025的圣诞节
+
+过了一整年，此刻正是2026年临近圣诞节的日子，`GPT-astra-6.3` 横空出世，我让怹帮我补完 `BuiltIn-Cpp` 文件夹里面写的一个C++语法。这个语法会被 `VlppParser2` 处理成一个 GLR parser，不过因为 parsing 的过程没有 symbol resolving，所以必须在 AST 里面保留一些容忍歧义的余地，你可以在里面看到很多标记着 `@ambiguous` 的 class 就是这个意思。我准备了一个 cpp 文件，#include 了整个 github repo 的，包含 GacUI 在内的所有 cpp 文件，让 MSBuild preprocess 出来一个 33.5M 大小的 cpp 文件，让 `VlppParser2` 生成的 parser 去处理，经过六分钟成功处理完。这台机器的硬件是 ryzen 9900x3d + DDR5 64G + 读写均为7G 的 4T SSD。
+
+`GPT-sol-5.6` 的出现让人类仅需 code review 的 vibe coding 终于成为可能，不过 `VlppParser2` 的代码在这段时间几乎没怎么更新，绝大多数代码依然是原汁原味古法出来的。这应该是我纯古法编程最后的一个复杂的项目了，不像 `GacUI` 已经塞进去海量 AI 写的代码。`VlppParser2` 作为这么复杂的古法 GLR parser generator，健壮性和性能看起来还是不错的。不过接下去的好几个新 feature 就要交给 `GPT-astra-6.3` 大人了XD。
