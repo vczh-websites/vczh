@@ -6,7 +6,15 @@ AI必读：[烘焙工具和倾向](./Background.md)
 
 ## Next
 
-FC {5:50, 6:10} * Dev {25s, 45s}
+FC {5:25, 5:45} * Dev {20s, 40s}
+
+- `100g Esmeralda Higo [1].alog`
+  - 20s drop
+  - 40s drop
+
+- `100g Esmeralda Higo [2].alog`
+  - 20s drop
+  - 40s drop
 
 ## 2026-11-19, 9C 72% Humidity
 

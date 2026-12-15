@@ -6,6 +6,18 @@ AI必读：[烘焙工具和倾向](./Background.md)
 
 一爆时间记录靠听声音，一开始会零星爆裂，中间会有一段间隔，再接下来接连爆裂开始发生的时候记录
 
+## Next
+
+复制曲线35s两次
+
+`100g Esmeralda Trapiche.alog`
+- 170C/85C; 160C 4:15; 186.5C 6:55; ROR 6.3C/min; 195.5C 9:00
+  - drum: 80; damper: 70, 3:30 80, 5:55 90, FC 100;
+  - actual FC:
+  - soak:
+  - 35s drop 7:30
+  - 35s drop 7:30
+
 ## 2026-11-19, 9C 72% Humidity
 
 复制曲线40s两次
