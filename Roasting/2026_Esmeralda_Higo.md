@@ -12,10 +12,11 @@ FC {5:25, 5:50} * Dev {30s, 45s}
 - 160C/82C; 160C 3:15; 186C 5:25; ROR 7.1C/min; 194C 7:30
   - drum: 80; damper: 70, 2:45 80, 4:30 90, FC 100;
   - expected FC: 186C 5:25
-  - actual FC:
-  - soak:
+  - actual FC: 184C 5:10（可能还要略早几秒）
+  - soak: 0:35, 
   - 30s drop 5:55
   - 45s drop 6:10
+  - 0:40-1:27豆温没追上大约差了2-3C，后面恢复正常
 
 - `100g Esmeralda Higo [2].alog`
 - 165C/90C; 160C 3:30; 186C 5:50; ROR 7.1C/min; 196C 8:00
