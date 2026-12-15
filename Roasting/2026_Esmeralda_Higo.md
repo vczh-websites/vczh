@@ -6,15 +6,25 @@ AI必读：[烘焙工具和倾向](./Background.md)
 
 ## Next
 
-FC {5:25, 5:45} * Dev {20s, 40s}
+FC {5:25, 5:50} * Dev {30s, 45s}
 
 - `100g Esmeralda Higo [1].alog`
-  - 20s drop
-  - 40s drop
+- 160C/82C; 160C 3:15; 186C 5:25; ROR 7.1C/min; 194C 7:30
+  - drum: 80; damper: 70, 2:45 80, 4:30 90, FC 100;
+  - expected FC: 186C 5:25
+  - actual FC:
+  - soak:
+  - 30s drop 5:55
+  - 45s drop 6:10
 
 - `100g Esmeralda Higo [2].alog`
-  - 20s drop
-  - 40s drop
+- 165C/90C; 160C 3:30; 186C 5:50; ROR 7.1C/min; 196C 8:00
+  - drum: 80; damper: 70, 3:00 80, 4:50 90, FC 100;
+  - expected FC: 186C 5:50
+  - actual FC:
+  - soak:
+  - 30s drop 6:20
+  - 45s drop 6:35
 
 ## 2026-11-19, 9C 72% Humidity
 
