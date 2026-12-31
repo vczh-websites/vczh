@@ -10,7 +10,8 @@ AI必读：[烘焙工具和倾向](./Background.md)
 - 170C/87.5C; 160C 4:00; 187C 6:25; ROR 6.9C/min; 194.5C 8:15
   - drum: 80; damper: 70, 3:15 80, 5:25 90, FC 100;
   - expected FC: 186.5C 6:25
-  - actual FC: 188C 6:40
-  - soak: 1:00/1:45
+  - actual FC: 188C 6:40, 188.9C 6:47
+  - soak: 1:00/1:45, 0:58/1:43
   - 40s drop 7:20
   - 55s drop 7:35
+  - 也许需要掏出FC 190C曲线
