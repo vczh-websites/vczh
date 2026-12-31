@@ -1,4 +1,4 @@
-# Sudan Rume (2026, Natural 100g)
+# CGLE Sudan Rume (2026, Natural 100g)
 
 AI必读：[烘焙工具和倾向](./Background.md)
 

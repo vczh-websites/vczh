@@ -8,7 +8,7 @@
 - [Esmeralda Trapiche 3NB](./2026_Esmeralda_Trapiche.md)
 - [Elida Vuelte](./2026_Elida_Vuelte.md)
 - [Esmeralda Higo 6FB](./2026_Esmeralda_Higo.md)
-- [Sudan Rume](./2026_SudanRume.md)
+- [CGLE Sudan Rume](./2026_CGLE_SudanRume.md)
 - Archived
   - [CGLE 2024](./2024_CGLE.md)
   - [Pepe Jijon Sidra](./Archived/2025_Sidra.md)
