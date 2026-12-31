@@ -6,10 +6,21 @@ AI必读：[烘焙工具和倾向](./Background.md)
 
 ## Next
 
-- 曲线2夹生目前去掉。
-- 曲线一：+45s +60s
-- 曲线新：+30s +45s
-  - 3:25转黄，184.5C/185C 5:25/5:20
+- `100g Esmeralda Higo [1].alog`
+- 160C/82C; 160C 3:15; 186C 5:25; ROR 7.1C/min; 194C 7:30
+  - drum: 80; damper: 70, 2:45 80, 4:30 90;
+  - expected FC: 184C 5:10
+  - actual FC:
+  - 45s drop 6:10
+  - 55s drop 6:20
+
+- `100g Esmeralda Higo [2].alog`
+- 160C/82C; 160C 3:25; 184.5C 5:25; ROR 7.2C/min; 190C 7:00
+  - drum: 80; damper: 70, 2:45 80, 4:30 90;
+  - expected FC: 184C 5:25
+  - actual FC:
+  - 45s drop 6:10
+  - 55s drop 6:20
 
 ## 2026-12-15, 8C Humidity 74%
 

@@ -1,6 +1,5 @@
 # Roasting with Sniper M2 Pro
 
-- [CGLE 2024](./2024_CGLE.md)
 - [Peach](./2026_Peach.md)
 - [2025 V01](./2025_BOP_V01.md)
 - [Finca Deborah Nirvana](./2026_FD_Nirvana.md)
@@ -9,7 +8,9 @@
 - [Esmeralda Trapiche 3NB](./2026_Esmeralda_Trapiche.md)
 - [Elida Vuelte](./2026_Elida_Vuelte.md)
 - [Esmeralda Higo 6FB](./2026_Esmeralda_Higo.md)
+- [Sudan Rume](./2026_SudanRume.md)
 - Archived
+  - [CGLE 2024](./2024_CGLE.md)
   - [Pepe Jijon Sidra](./Archived/2025_Sidra.md)
   - [Lerida Geisha](./Archived/2025_Lerida.md)
   - [Finca Deborah Echo](./Archived/2025_FD_Echo.md)
