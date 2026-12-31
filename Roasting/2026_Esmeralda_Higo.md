@@ -10,15 +10,17 @@ AI必读：[烘焙工具和倾向](./Background.md)
 - 160C/82C; 160C 3:15; 186C 5:25; ROR 7.1C/min; 194C 7:30
   - drum: 80; damper: 70, 2:45 80, 4:30 90;
   - expected FC: 184C 5:10
-  - actual FC:
+  - actual FC: 183.8C 5:15, 183.2C 5:10
+  - soak: 0:32, 0:36
   - 45s drop 6:10
   - 55s drop 6:20
 
 - `100g Esmeralda Higo [2].alog`
 - 160C/82C; 160C 3:25; 184.5C 5:25; ROR 7.2C/min; 190C 7:00
-  - drum: 80; damper: 70, 2:45 80, 4:30 90;
+  - drum: 80; damper: 70, 2:55 80, 4:50 90;
   - expected FC: 184C 5:25
   - actual FC:
+  - soak:
   - 45s drop 6:10
   - 55s drop 6:20
 
