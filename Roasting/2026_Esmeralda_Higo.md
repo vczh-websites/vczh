@@ -12,8 +12,8 @@ AI必读：[烘焙工具和倾向](./Background.md)
   - expected FC: 184C 5:10
   - actual FC: 183.8C 5:15, 183.2C 5:10
   - soak: 0:32, 0:36
-  - 45s drop 6:10
-  - 55s drop 6:20
+  - 45s drop 6:10 71.8/91.5 为什么跟上一次差别有点大
+  - 55s drop 6:20 70.9/91.7
 
 - `100g Esmeralda Higo [2].alog`
 - 160C/82C; 160C 3:25; 184.5C 5:25; ROR 7.2C/min; 190C 7:00
@@ -21,8 +21,8 @@ AI必读：[烘焙工具和倾向](./Background.md)
   - expected FC: 184C 5:25
   - actual FC: 183.4C 5:22, 183.8C 5:24
   - soak: 0:28, 0:30
-  - 45s drop 6:10
-  - 55s drop 6:20
+  - 45s drop 6:10 80.7/100.8 如果测量没有误差，说明这个曲线发展应该接近55s，靠近40s属于夹生
+  - 55s drop 6:20 77.5/91.6
 
 ## 2026-12-15, 8C Humidity 74%
 
